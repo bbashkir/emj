@@ -1,0 +1,198 @@
+title: clippy
+emojis:
+  - name: a
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/a.png
+  - name: aa
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/aa.png
+  - name: alarm
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/alarm.gif
+  - name: atfinnfly
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/atfinnfly.gif
+  - name: b
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/b.png
+  - name: baby-yoda-soup
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/baby-yoda-soup.gif
+  - name: backwards_parrot
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/backwards_parrot.gif
+  - name: bb
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/bb.png
+  - name: bedge
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/bedge.png
+  - name: bigcat
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/bigcat.gif
+  - name: bmodance
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/bmodance.gif
+  - name: bongocat
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/bongocat.gif
+  - name: bongocat_code
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/bongocat_code.gif
+  - name: burn_it
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/burn_it.gif
+  - name: c
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/c.png
+  - name: cat_dance
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/cat_dance.gif
+  - name: cat_myaa
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/cat_myaa.gif
+  - name: cat_nope
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/cat_nope.gif
+  - name: cat_smile
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/cat_smile.jpeg
+  - name: cat_typing
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/cat_typing.gif
+  - name: cat_yes
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/cat_yes.gif
+  - name: catjam
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/catjam.gif
+  - name: catjam_fast
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/catjam_fast.gif
+  - name: cavemanspongebob
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/cavemanspongebob.gif
+  - name: cc
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/cc.png
+  - name: chatting
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/chatting.gif
+  - name: clapping_corgi
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/clapping_corgi.gif
+  - name: cryingcat
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/cryingcat.png
+  - name: cute_hopeless_pepe
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/cute_hopeless_pepe.png
+  - name: cutedog
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/cutedog.gif
+  - name: d
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/d.png
+  - name: da
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/da.png
+  - name: dd
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/dd.png
+  - name: dog_eating
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/dog_eating.gif
+  - name: doge
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/doge.png
+  - name: doge_dance
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/doge_dance.gif
+  - name: dogeheart
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/dogeheart.png
+  - name: drakeno
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/drakeno.png
+  - name: durka
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/durka.png
+  - name: dushno
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/dushno.png
+  - name: e
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/e.png
+  - name: ee
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/ee.png
+  - name: evil_parrot
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/evil_parrot.gif
+  - name: f
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/f.png
+  - name: facepalm
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/facepalm.png
+  - name: fake
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/fake.gif
+  - name: ff
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/ff.png
+  - name: flying_money_parrot
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/flying_money_parrot.gif
+  - name: froge_bonk
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/froge_bonk.gif
+  - name: fry
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/fry.jpeg
+  - name: g
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/g.png
+  - name: gg
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/gg.png
+  - name: h
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/h.png
+  - name: hackermans
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/hackermans.gif
+  - name: haha
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/haha.jpeg
+  - name: happy
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/happy.gif
+  - name: harold
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/harold.jpeg
+  - name: hearth21
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/hearth21.gif
+  - name: hellokittywave
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/hellokittywave.gif
+  - name: hh
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/hh.png
+  - name: hide
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/hide.gif
+  - name: homey
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/homey.gif
+  - name: i
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/i.png
+  - name: ii
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/ii.png
+  - name: intensive-report_0.0.3_fix_leader_role
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/intensive-report_0.0.3_fix_leader_role.zip
+  - name: j
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/j.png
+  - name: jammies
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/jammies.gif
+  - name: jj
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/jj.png
+  - name: k
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/k.png
+  - name: kek
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/kek.png
+  - name: kekewait
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/kekewait.png
+  - name: kekw
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/kekw.png
+  - name: kitten
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/kitten.gif
+  - name: kk
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/kk.png
+  - name: kostyl
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/kostyl.png
+  - name: l
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/l.png
+  - name: library
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/library.gif
+  - name: linkedin
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/linkedin.png
+  - name: ll
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/ll.png
+  - name: lockscreen
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/lockscreen.png
+  - name: logo
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/logo.jpg
+  - name: lol
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/lol.gif
+  - name: lovemeow
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/lovemeow.gif
+  - name: lurking
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/lurking.gif
+  - name: m
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/m.png
+  - name: mike
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/mike.png
+  - name: mm
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/mm.png
+  - name: modcheck
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/modcheck.gif
+  - name: monkajesus
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/monkajesus.png
+  - name: monkax
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/monkax.gif
+  - name: monkey_look
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/monkey_look.gif
+  - name: monkeyshock
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/monkeyshock.gif
+  - name: n
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/n.png
+  - name: net
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/net.png
+  - name: ng_parrot
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/ng_parrot.gif
+  - name: nn
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/nn.png
+  - name: none
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/none.jpeg
+  - name: nyancat
+    src: https://raw.githubusercontent.com/bbashkir/emj/main/emj1/nyancat.gif
